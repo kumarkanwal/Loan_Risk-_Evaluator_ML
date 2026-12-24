@@ -1,0 +1,30 @@
+# Python virtual environments
+.ve/
+.venv/
+venv/
+env/
+
+# Python caches and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets (keep .streamlit/config.toml)
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Keep the course report private by default
+/MiTE_Loan_Risk_Project_Final.pdf
